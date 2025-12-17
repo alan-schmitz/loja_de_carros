@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Carros</title>
+</head>
+<body>
+    <h1>Lista de Carros</h1>
+    <ul>
+        {% for carro in carros %}
+            <li>
+                <strong>{{ carro.nome }}</strong> - {{ carro.marca }} - {{ carro.ano }} - R$ {{ carro.preco }}<br>
+                <p>{{ carro.descricao }}</p>
+            </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
